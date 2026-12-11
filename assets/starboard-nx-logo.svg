@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="#0F172A"/>
+
+  <!-- Left sculpted Switch-red tapered anchor arm & sleek fluke -->
+  <path d="M234,404 C156,398 96,338 92,260 L72,272 L106,204 L152,258 L128,256 C134,316 178,358 234,366 Z" fill="#FF3B4E"/>
+
+  <!-- Right sculpted Switch-cyan tapered anchor arm & sleek fluke (exact mirror) -->
+  <path d="M278,404 C356,398 416,338 420,260 L440,272 L406,204 L360,258 L384,256 C378,316 334,358 278,366 Z" fill="#00C3E3"/>
+
+  <!-- Center crisp white anchor shaft, shackle ring, tapered stock & sharp keel -->
+  <circle cx="256" cy="112" r="32" fill="none" stroke="#F8FAFC" stroke-width="24"/>
+  <path d="M180,180 L332,180 L322,206 L190,206 Z" fill="#F8FAFC"/>
+  <path d="M242,144 L270,144 L274,394 L256,430 L238,394 Z" fill="#F8FAFC"/>
+</svg>
