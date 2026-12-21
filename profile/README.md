@@ -9,6 +9,7 @@ Starboard develops native Nintendo Switch ports of unported titles from other pl
 | Repository | Role |
 | --- | --- |
 | [**sm3dl-switch**](https://github.com/starboard-nx/sm3dl-switch) | Native Nintendo Switch port of *Super Mario 3D Land* (1080p60 docked, 720p60 handheld, PC shader precompilation, in-game updates) |
+| [**albw-switch**](https://github.com/starboard-nx/albw-switch) | Native Nintendo Switch port of *The Legend of Zelda: A Link Between Worlds* (1080p60 docked, 720p60 handheld, single-screen Switch UI, PC shader precompilation, in-game updates) |
 | [**starboard-ctr**](https://github.com/starboard-nx/starboard-ctr) | Shared Nintendo 3DS runtime for Switch (`deko3d`, host shader precompiler, 2D UI upscaling, `FastLoad`, audio, and updater) |
 | [**starboard-recomp**](https://github.com/starboard-nx/starboard-recomp) | Static ARM32-to-AArch64 recompiler, ELF linker, and zero-dependency PC setup tooling in Rust |
 
